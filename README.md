@@ -158,7 +158,7 @@ This project was built and maintained by **[ReliefAI](https://github.com/shubham
 Prefer working locally? You need Node.js and npm:
 
 ```sh
-git clone https://github.com/shubhamrajjak-sys/Relief_AI.git
+git clone git clone <this-repository-url>
 cd Relief_AI
 npm install
 npm run dev
