@@ -133,8 +133,6 @@ The final website should feel like an AI-powered emergency logistics platform ra
 ## 🔗 Project Links
 
 - 🌐 **Live Deployment**: [https://relief-ai-nu.vercel.app/](https://relief-ai-nu.vercel.app/)
-- 💻 **GitHub Repository**: [https://github.com/shubhamrajjak-sys/Relief_AI](https://github.com/shubhamrajjak-sys/Relief_AI)
-- ⚡ **Vercel Dashboard**: [https://vercel.com/shubhamrajjak-sys-projects/relief-ai](https://vercel.com/shubhamrajjak-sys-projects/relief-ai)
 
 ---
 
